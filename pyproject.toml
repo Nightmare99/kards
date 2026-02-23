@@ -1,0 +1,18 @@
+[project]
+name = "kards"
+version = "0.1.0"
+description = "Trading card image processing - arrange cards in 3x3 A4 layouts"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=10.0.0",
+]
+
+[project.scripts]
+kards = "kards.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kards"]
